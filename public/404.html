@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecionando…</title>
+    <script>
+      // GitHub Pages não suporta roteamento client-side nativamente: ao acessar
+      // uma URL como /blog/post/slug diretamente, ele serve este 404.html.
+      // Guardamos a URL pedida e redirecionamos para "/", onde um script em
+      // index.html restaura o caminho antes do React Router assumir.
+      sessionStorage.redirect = location.href
+    </script>
+    <meta http-equiv="refresh" content="0; URL='/'" />
+  </head>
+  <body></body>
+</html>
