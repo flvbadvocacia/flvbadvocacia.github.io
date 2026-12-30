@@ -1,4 +1,6 @@
 import { LOGO, APP_URL, WHATSAPP, INSTAGRAM, THREADS } from '../constants.js'
+import { Link } from 'react-router-dom'
+import { GA_ID, reabrirPreferencias } from '../analytics.js'
 import { IconWhatsApp, IconMail, IconUser, IconInstagram, IconThreads } from '../icons.jsx'
 
 export default function Footer() {
@@ -37,6 +39,16 @@ export default function Footer() {
       </div>
       <p className="footer__legal">
         © {new Date().getFullYear()} Fernandes, Lopes e Villas Bôas — Advocacia Especializada.
+        {' · '}
+        <Link to="/privacidade">Política de Privacidade</Link>
+        {GA_ID && (
+          <>
+            {' · '}
+            <button type="button" className="link-botao" onClick={reabrirPreferencias}>
+              Preferências de cookies
+            </button>
+          </>
+        )}
       </p>
     </footer>
   )

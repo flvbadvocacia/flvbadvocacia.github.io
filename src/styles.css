@@ -404,3 +404,46 @@ a:focus-visible, button:focus-visible {
   .hero__inner { flex-direction: column-reverse; align-items: flex-start; }
   .hero__logo { width: 150px; }
 }
+
+/* ===== Política de Privacidade ===== */
+.post__corpo h2 { font-size: 1.25rem; margin: 2rem 0 0.8rem; }
+.footer__legal a, .footer__legal .link-botao { color: var(--aco); }
+.footer__legal a:hover, .footer__legal .link-botao:hover { color: var(--prata); }
+.link-botao {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--marinho-claro);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ===== Aviso de cookies ===== */
+.cookies {
+  position: fixed;
+  left: 1.2rem;
+  right: 5.5rem; /* não cobre o botão flutuante do WhatsApp */
+  bottom: 1.2rem;
+  z-index: 40;
+  max-width: 720px;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1rem 1.2rem;
+  background: var(--farda);
+  color: var(--nuvem);
+  border: 1px solid rgba(183, 200, 201, 0.25);
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.cookies a { color: var(--prata); }
+.cookies__acoes { display: flex; gap: 0.6rem; flex-shrink: 0; }
+.cookies .btn { padding: 0.6rem 1.1rem; font-size: 0.88rem; cursor: pointer; }
+.cookies .btn--ghost { background: transparent; }
+@media (max-width: 760px) {
+  .cookies { flex-direction: column; align-items: stretch; right: 1.2rem; bottom: 5.5rem; }
+  .cookies__acoes .btn { flex: 1; justify-content: center; }
+}
